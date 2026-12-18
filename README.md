@@ -261,8 +261,8 @@ The current software draws ZORO's face in the terminal (`( ^ _ ^ )`, `( T _ T )`
 
 ### 1. Clone
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/majumderswastik2020-dot/ZORO-AI-NER.git
+cd ZORO-AI-NER
 ```
 
 ### 2. Install dependencies
