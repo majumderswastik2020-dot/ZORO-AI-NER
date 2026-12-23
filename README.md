@@ -365,3 +365,7 @@ ZORO handles sensitive health-related information. Data is stored locally, and c
 Licensed under the **MIT License** (add a `LICENSE` file).
 
 <p align="center">Made with ❤️ for the elders of North-East India</p>
+
+## Authors
+- majumderswastik2020-dot
+- Dev-GameLegend
